@@ -1,0 +1,19 @@
+{
+  "name": "vilexsmp-store",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "npx --yes wrangler@4 dev",
+    "deploy": "npx --yes wrangler@4 deploy",
+    "build": "node build.mjs",
+    "predev": "npm run build",
+    "predeploy": "npm run build",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
